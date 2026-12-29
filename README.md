@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | EP10 | [AI agent 到底是什么](ep10-ai-agent-receipt/README.md) | 做你的第一个 AI agent，把一堆 receipt 整理成 Excel |
 | EP13 | [12 个 AI 员工，最后只留 3 个](ep13-ai-staff-rules/README.md) | 一张给 AI 员工的规矩，填几个字就可以用 |
+| EP14 | [叫 AI 整理你的 Download folder](ep14-ai-sort-folder/README.md) | 一段 prompt，帮你把乱七八糟的 file 分类、改名 |
 
 ## EP10：AI agent 到底是什么
 
@@ -23,6 +24,15 @@ https://github.com/Kahyong0214/jordan-ai-packs/blob/main/ep10-ai-agent-receipt/R
 ```
 请打开这个 link 读完，然后一步一步带我做。一次只讲一步，等我做完才讲下一步。打不开就直接告诉我，不要自己编。
 https://github.com/Kahyong0214/jordan-ai-packs/blob/main/ep13-ai-staff-rules/README.md
+```
+
+## EP14：叫 AI 整理你的 Download folder
+
+乱七八糟的 file，AI 打开看过，分好类，改成看得懂的名字。它先给你一张 list，你讲 OK 才动手，不会 delete。没有 file 可以试也不用担心，里面有练习用的假 file。
+
+```
+请打开这个 link 读完，然后一步一步带我做。一次只讲一步，等我做完才讲下一步。打不开就直接告诉我，不要自己编。
+https://github.com/Kahyong0214/jordan-ai-packs/blob/main/ep14-ai-sort-folder/README.md
 ```
 
 ## AI 讲它打不开 link？
